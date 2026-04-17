@@ -4,7 +4,7 @@ const mysql = require('mysql2/promise');
 const poolPatrimonio = mysql.createPool({
     host: 'localhost',
     user: 'root', 
-    password: 'tu_password', 
+    password: 'password', 
     database: 'db_patrimonio',
     waitForConnections: true,
     connectionLimit: 10
